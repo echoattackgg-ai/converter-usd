@@ -5,15 +5,15 @@
  "usdt": 87.23,
  "usdtPrev": 87.56,
  "usdtSrc": "Rapira",
- "usd": 83.21019,
+ "usd": 82.927092,
  "usdPrev": null,
  "usdLow": null,
  "usdHigh": null,
  "usdSrc": "рынок",
- "ts": 1797356874233,
+ "ts": 1797402578676,
  "parts": {
   "usd": true,
   "cbr": true,
-  "usdt": true
+  "usdt": false
  }
 }
