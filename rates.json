@@ -10,10 +10,10 @@
  "usdLow": null,
  "usdHigh": null,
  "usdSrc": "рынок",
- "ts": 1798314856826,
+ "ts": 1798315459121,
  "parts": {
   "usd": true,
   "cbr": true,
-  "usdt": false
+  "usdt": true
  }
 }
