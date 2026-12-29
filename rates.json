@@ -2,7 +2,7 @@
  "cbr": 82.081,
  "cbrPrev": 81.9726,
  "cbrDate": "2026-12-30T11:30:00+03:00",
- "usdt": 87.94,
+ "usdt": 87.96,
  "usdtPrev": 87.51,
  "usdtSrc": "Rapira",
  "usd": 82.081133,
@@ -10,10 +10,10 @@
  "usdLow": null,
  "usdHigh": null,
  "usdSrc": "рынок",
- "ts": 1798586808579,
+ "ts": 1798587411637,
  "parts": {
   "usd": true,
-  "cbr": true,
+  "cbr": false,
   "usdt": true
  }
 }
